@@ -1,8 +1,8 @@
 // Keeps a complete copy of the game on the phone so that it opens without a signal.
 // The build fills in VERSION and FILES (see vite.config.ts). A new version is stored in full before the old one is thrown
 // away, so an update that is cut off part-way leaves the old copy working.
-const VERSION = '7b4cd9e82f7f'
-const FILES = ["./","./assets/bundler-CXrpJKHY.js","./assets/clip-maker-B7poO6Cx.js","./assets/fredoka-latin-wght-normal-COjSTQuZ.woff2","./assets/index-BspF3PMf.css","./assets/index-CxST8KAE.js","./assets/lilita-one-latin-400-normal-DJTEF1DC.woff2","./icon-192.png","./icon-512.png","./manifest.webmanifest"]
+const VERSION = 'a9bd0864fb3d'
+const FILES = ["./","./assets/bundler-CXrpJKHY.js","./assets/clip-maker-B7poO6Cx.js","./assets/fredoka-latin-wght-normal-COjSTQuZ.woff2","./assets/index-CxwFzuAF.js","./assets/index-i_KGjnzl.css","./assets/lilita-one-latin-400-normal-DJTEF1DC.woff2","./icon-192.png","./icon-512.png","./manifest.webmanifest"]
 const STORE = `snow-throw-${VERSION}`
 
 self.addEventListener('install', (event) => {
